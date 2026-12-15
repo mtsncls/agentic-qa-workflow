@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T18:21:17.988Z",
+  "fetchedAt": "2026-12-15T22:31:20.669Z",
   "baseUrl": "https://ureport-standalone-6rd8.onrender.com",
   "product": "agentic-qa-workflow",
   "type": "E2E",
@@ -19,7 +19,7 @@
         "issueUrl": "mock://jira/browse/QA-101",
         "projects": "chromium",
         "risk": "auth,cart,checkout,critical,payment,pii,regression,revenue",
-        "runId": "pipeline-QA-101-1793097197491",
+        "runId": "pipeline-QA-101-1793110476531",
         "ticket": "QA-101",
         "verdicts": "product_bug=0;flaky=0;test_issue=0;environment=0"
       }
@@ -39,7 +39,7 @@
         "issueUrl": "mock://jira/browse/QA-101",
         "projects": "chromium",
         "risk": "auth,cart,checkout,critical,payment,pii,regression,revenue",
-        "runId": "pipeline-QA-101-1793110476531",
+        "runId": "pipeline-QA-101-1793099050887",
         "ticket": "QA-101",
         "verdicts": "product_bug=0;flaky=0;test_issue=0;environment=0"
       }
@@ -139,7 +139,7 @@
         "issueUrl": "mock://jira/browse/QA-101",
         "projects": "chromium",
         "risk": "auth,cart,checkout,critical,payment,pii,regression,revenue",
-        "runId": "pipeline-QA-101-1793099050887",
+        "runId": "pipeline-QA-101-1793097196003",
         "ticket": "QA-101",
         "verdicts": "product_bug=0;flaky=0;test_issue=0;environment=0"
       }
@@ -159,7 +159,7 @@
         "issueUrl": "mock://jira/browse/QA-101",
         "projects": "chromium",
         "risk": "auth,cart,checkout,critical,payment,pii,regression,revenue",
-        "runId": "pipeline-QA-101-1793097196003",
+        "runId": "pipeline-QA-101-1793097197491",
         "ticket": "QA-101",
         "verdicts": "product_bug=0;flaky=0;test_issue=0;environment=0"
       }
