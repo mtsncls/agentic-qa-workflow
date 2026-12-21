@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T08:58:52.923Z",
+  "fetchedAt": "2026-12-21T10:00:39.341Z",
   "baseUrl": "https://ureport-standalone-6rd8.onrender.com",
   "product": "agentic-qa-workflow",
   "type": "E2E",
@@ -39,26 +39,6 @@
         "issueUrl": "mock://jira/browse/QA-101",
         "projects": "chromium",
         "risk": "auth,cart,checkout,critical,payment,pii,regression,revenue",
-        "runId": "pipeline-QA-101-1794999537690",
-        "ticket": "QA-101",
-        "verdicts": "product_bug=0;flaky=0;test_issue=0;environment=0"
-      }
-    },
-    {
-      "product": "agentic-qa-workflow",
-      "type": "E2E",
-      "team": "QA",
-      "browser": "CHROME",
-      "extras": {
-        "app": "https://www.saucedemo.com",
-        "avgConfidence": "",
-        "bugsCreated": "0",
-        "coverage": "4/4",
-        "criteria": "4",
-        "generatedSpecs": "0",
-        "issueUrl": "mock://jira/browse/QA-101",
-        "projects": "chromium",
-        "risk": "auth,cart,checkout,critical,payment,pii,regression,revenue",
         "runId": "pipeline-QA-101-1793099050887",
         "ticket": "QA-101",
         "verdicts": "product_bug=0;flaky=0;test_issue=0;environment=0"
@@ -79,47 +59,7 @@
         "issueUrl": "mock://jira/browse/QA-101",
         "projects": "chromium",
         "risk": "auth,cart,checkout,critical,payment,pii,regression,revenue",
-        "runId": "pipeline-QA-101-1793098107420",
-        "ticket": "QA-101",
-        "verdicts": "product_bug=0;flaky=0;test_issue=0;environment=0"
-      }
-    },
-    {
-      "product": "agentic-qa-workflow",
-      "type": "E2E",
-      "team": "QA",
-      "browser": "CHROME",
-      "extras": {
-        "app": "https://www.saucedemo.com",
-        "avgConfidence": "",
-        "bugsCreated": "0",
-        "coverage": "4/4",
-        "criteria": "4",
-        "generatedSpecs": "0",
-        "issueUrl": "mock://jira/browse/QA-101",
-        "projects": "chromium",
-        "risk": "auth,cart,checkout,critical,payment,pii,regression,revenue",
-        "runId": "pipeline-QA-101-1793097197491",
-        "ticket": "QA-101",
-        "verdicts": "product_bug=0;flaky=0;test_issue=0;environment=0"
-      }
-    },
-    {
-      "product": "agentic-qa-workflow",
-      "type": "E2E",
-      "team": "QA",
-      "browser": "CHROME",
-      "extras": {
-        "app": "https://www.saucedemo.com",
-        "avgConfidence": "",
-        "bugsCreated": "0",
-        "coverage": "4/4",
-        "criteria": "4",
-        "generatedSpecs": "0",
-        "issueUrl": "mock://jira/browse/QA-101",
-        "projects": "chromium",
-        "risk": "auth,cart,checkout,critical,payment,pii,regression,revenue",
-        "runId": "pipeline-QA-101-1793097196003",
+        "runId": "pipeline-QA-101-1793110476531",
         "ticket": "QA-101",
         "verdicts": "product_bug=0;flaky=0;test_issue=0;environment=0"
       }
@@ -159,7 +99,67 @@
         "issueUrl": "mock://jira/browse/QA-101",
         "projects": "chromium",
         "risk": "auth,cart,checkout,critical,payment,pii,regression,revenue",
-        "runId": "pipeline-QA-101-1793110476531",
+        "runId": "pipeline-QA-101-1793097196003",
+        "ticket": "QA-101",
+        "verdicts": "product_bug=0;flaky=0;test_issue=0;environment=0"
+      }
+    },
+    {
+      "product": "agentic-qa-workflow",
+      "type": "E2E",
+      "team": "QA",
+      "browser": "CHROME",
+      "extras": {
+        "app": "https://www.saucedemo.com",
+        "avgConfidence": "",
+        "bugsCreated": "0",
+        "coverage": "4/4",
+        "criteria": "4",
+        "generatedSpecs": "0",
+        "issueUrl": "mock://jira/browse/QA-101",
+        "projects": "chromium",
+        "risk": "auth,cart,checkout,critical,payment,pii,regression,revenue",
+        "runId": "pipeline-QA-101-1793097197491",
+        "ticket": "QA-101",
+        "verdicts": "product_bug=0;flaky=0;test_issue=0;environment=0"
+      }
+    },
+    {
+      "product": "agentic-qa-workflow",
+      "type": "E2E",
+      "team": "QA",
+      "browser": "CHROME",
+      "extras": {
+        "app": "https://www.saucedemo.com",
+        "avgConfidence": "",
+        "bugsCreated": "0",
+        "coverage": "4/4",
+        "criteria": "4",
+        "generatedSpecs": "0",
+        "issueUrl": "mock://jira/browse/QA-101",
+        "projects": "chromium",
+        "risk": "auth,cart,checkout,critical,payment,pii,regression,revenue",
+        "runId": "pipeline-QA-101-1793098107420",
+        "ticket": "QA-101",
+        "verdicts": "product_bug=0;flaky=0;test_issue=0;environment=0"
+      }
+    },
+    {
+      "product": "agentic-qa-workflow",
+      "type": "E2E",
+      "team": "QA",
+      "browser": "CHROME",
+      "extras": {
+        "app": "https://www.saucedemo.com",
+        "avgConfidence": "",
+        "bugsCreated": "0",
+        "coverage": "4/4",
+        "criteria": "4",
+        "generatedSpecs": "0",
+        "issueUrl": "mock://jira/browse/QA-101",
+        "projects": "chromium",
+        "risk": "auth,cart,checkout,critical,payment,pii,regression,revenue",
+        "runId": "pipeline-QA-101-1794999537690",
         "ticket": "QA-101",
         "verdicts": "product_bug=0;flaky=0;test_issue=0;environment=0"
       }
